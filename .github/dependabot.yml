@@ -11,6 +11,10 @@ updates:
     open-pull-requests-limit: 5
     groups:
       androidx: { patterns: ["androidx.*"] }
+    ignore:
+      # CodeQL's Kotlin extractor rejects Kotlin >= 2.4.30 ("Kotlin version 2.5.0 is too recent"); revisit when CodeQL supports it.
+      - dependency-name: "org.jetbrains.kotlin.plugin.compose"
+        versions: [">=2.4.30"]
   - package-ecosystem: pip
     directory: /pc
     schedule: { interval: weekly }
