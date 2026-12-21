@@ -11,6 +11,15 @@ updates:
     open-pull-requests-limit: 5
     groups:
       androidx: { patterns: ["androidx.*"] }
+    ignore:
+      # Compose BOM 2026.12.00 / Material3 1.6.0-alpha* need compileSdk 37.2+ (CI compiles against 37.0): checkDebugAarMetadata fails.
+      # Revisit after bumping compileSdk or when these go stable.
+      - dependency-name: "androidx.compose:compose-bom"
+        versions: [">=2026.12.00"]
+      - dependency-name: "androidx.compose.material3:material3"
+        versions: [">=1.6.0-alpha01"]
+      - dependency-name: "androidx.compose.material3:material3-adaptive-navigation-suite"
+        versions: [">=1.6.0-alpha01"]
   - package-ecosystem: pip
     directory: /pc
     schedule: { interval: weekly }
