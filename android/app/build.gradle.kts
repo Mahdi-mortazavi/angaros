@@ -137,12 +137,12 @@ kotlin {
 }
 
 dependencies {
-    val bom = platform("androidx.compose:compose-bom:2026.09.00")
+    val bom = platform("androidx.compose:compose-bom:2026.12.00")
     implementation(bom)
     // Material 3 Expressive APIs (MotionScheme.expressive, ButtonGroup, LoadingIndicator, FloatingToolbar,
     // MaterialShapes) are only in 1.5; the BOM pins 1.4.0.
-    implementation("androidx.compose.material3:material3:1.5.0-rc01")
-    implementation("androidx.compose.material3:material3-adaptive-navigation-suite:1.5.0-rc01")
+    implementation("androidx.compose.material3:material3:1.6.0-alpha03")
+    implementation("androidx.compose.material3:material3-adaptive-navigation-suite:1.6.0-alpha03")
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.animation:animation")
     implementation("androidx.compose.ui:ui-tooling-preview")
@@ -152,7 +152,7 @@ dependencies {
     implementation("androidx.navigation:navigation-compose:2.10.2")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.10.0")
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.core:core-splashscreen:1.2.0")
     implementation("androidx.profileinstaller:profileinstaller:1.4.1")
     implementation("androidx.work:work-runtime:2.12.0")
